@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/free-token-eggs"
 SKILL = "free-token-eggs"
-LOCAL = "v2026.12.28"
+LOCAL = "v2026.12.28.1"
 TTL = 86400
 
 
